@@ -139,11 +139,11 @@ const config = {
       filename: 'css/[name].[hash].css'
     }),
     new WebpackPwaManifest({
-      name: 'MERN Store',
-      short_name: 'MERNStore',
-      description: 'MERN Store!',
-      background_color: '#fff',
-      theme_color: '#4a68aa',
+      name: 'SmartCart',
+      short_name: 'SmartCart',
+      description: 'SmartCart Ecommerce Platform',
+      background_color: '#121212',
+      theme_color: '#6C63FF',
       inject: true,
       ios: true,
       icons: [
